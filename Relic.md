@@ -2,7 +2,7 @@
 
 Relic is required thing to make a religion full complete. The church will not work unless a relic of the corresponding religion is laid on the altar.
 
-## Let's start
+## Example
 
 ```xml
   <ThingDef ParentName="ReligionRelic">
@@ -25,6 +25,8 @@ Relic is required thing to make a religion full complete. The church will not wo
     </stuffCategories>
   </ThingDef>
 ```
+
+## Let's start
 
 So basicly there is not much fun with this part. Simply you can add all code from above to your xml and make three changes: change defName of relic, change in CompRelic component and specify the path to your relic texture.
 
