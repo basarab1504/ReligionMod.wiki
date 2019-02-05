@@ -9,6 +9,32 @@ When Rimworld generates a pawn it's a process with a few incremental steps:
 
 Something like this. So, important thing that should be mentioned: when game generates traits it will look on bio of pawn. So when we edit tags to make a trait def - game will use them to compare with a pawn's bio.
 
+## Example
+```xml
+    <Religion.TraitDef_ReligionTrait>
+    	<defName>MotherReligion</defName>
+		<commonality>0.3</commonality>
+    	<degreeDatas>
+      	<li>
+        	<label>Mother Faith</label>
+        	<description>{PAWN_nameDef} believes in Great Mother.</description>
+      	</li>
+    	</degreeDatas>
+    	<conflictingTraits>
+			  <li>Pyromaniac</li>		
+    		<li>Abrasive</li>
+      	<li>Psychopath</li>
+    		<li>Cannibal</li>
+    	</conflictingTraits>  
+    	<requiredWorkTags>
+      		<li>Social</li>
+    	</requiredWorkTags>
+    	<disabledWorkTags>Violent</disabledWorkTags> 
+    	<foreignReligions>
+    		<li>SpaceSpiritsReligion</li>
+    	</foreignReligions>    		
+  </Religion.TraitDef_ReligionTrait>
+```
 ## Let's start.
  
 We start with defining a new TraitDef:
