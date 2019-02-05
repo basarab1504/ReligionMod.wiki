@@ -12,12 +12,12 @@ Something like this. So, important thing that should be mentioned: when game gen
 ## Example
 ```xml
     <Religion.TraitDef_ReligionTrait>
-    	<defName>MotherReligion</defName>
+    	<defName>YourReligionDefName</defName>
 		<commonality>0.3</commonality>
     	<degreeDatas>
       	<li>
-        	<label>Mother Faith</label>
-        	<description>{PAWN_nameDef} believes in Great Mother.</description>
+        	<label>YourReligion Faith</label>
+        	<description>{PAWN_nameDef} believes in YourReligionGod.</description>
       	</li>
     	</degreeDatas>
     	<conflictingTraits>
@@ -31,7 +31,7 @@ Something like this. So, important thing that should be mentioned: when game gen
     	</requiredWorkTags>
     	<disabledWorkTags>Violent</disabledWorkTags> 
     	<foreignReligions>
-    		<li>SpaceSpiritsReligion</li>
+    		<li>OtherReligionDefName</li>
     	</foreignReligions>    		
   </Religion.TraitDef_ReligionTrait>
 ```
