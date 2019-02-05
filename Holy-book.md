@@ -2,9 +2,7 @@
 
 Holy book is needed for worships. If want your religion have worships - you should add a holy book. it's a good idea to add a full description of your religion in a book descrtiption. 
 
-## Let's start
-
-You can just add this code to your xml and edit some lines:
+## Example
 
 ```xml
   <ThingDef ParentName="ReligionBookBase">
@@ -23,6 +21,8 @@ You can just add this code to your xml and edit some lines:
     </comps>
   </ThingDef>
 ```
+
+## Let's start
 
 First we have to set `ReligionBookBase` as a parent for your holy book. 
 
