@@ -21,13 +21,13 @@ Something like this. So, important thing that should be mentioned: when game gen
       	</li>
     	</degreeDatas>
     	<conflictingTraits>
-		<li>Pyromaniac</li>		
-    		<li>Abrasive</li>
-      	<li>Psychopath</li>
-    		<li>Cannibal</li>
+	  <li>Pyromaniac</li>		
+    	  <li>Abrasive</li>
+      	  <li>Psychopath</li>
+    	  <li>Cannibal</li>
     	</conflictingTraits>  
     	<requiredWorkTags>
-      		<li>Social</li>
+      	  <li>Social</li>
     	</requiredWorkTags>
     	<disabledWorkTags>Violent</disabledWorkTags> 
     	<foreignReligions>
