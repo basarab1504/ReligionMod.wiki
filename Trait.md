@@ -13,7 +13,7 @@ Something like this. So, important thing that should be mentioned: when game gen
 ```xml
     <Religion.TraitDef_ReligionTrait>
     	<defName>YourReligionDefName</defName>
-		<commonality>0.3</commonality>
+	<commonality>0.3</commonality>
     	<degreeDatas>
       	<li>
         	<label>YourReligion Faith</label>
@@ -21,7 +21,7 @@ Something like this. So, important thing that should be mentioned: when game gen
       	</li>
     	</degreeDatas>
     	<conflictingTraits>
-			  <li>Pyromaniac</li>		
+		<li>Pyromaniac</li>		
     		<li>Abrasive</li>
       	<li>Psychopath</li>
     		<li>Cannibal</li>
