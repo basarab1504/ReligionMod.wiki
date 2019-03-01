@@ -11,7 +11,6 @@ Something like this. So, important thing that should be mentioned: when game gen
 
 ## Example
 ```xml
-<Defs>
     <Religion.TraitDef_ReligionTrait>
     	<defName>YourReligionDefName</defName>
 	<commonality>0.3</commonality>
@@ -35,7 +34,6 @@ Something like this. So, important thing that should be mentioned: when game gen
     		<li>OtherReligionDefName</li>
     	</foreignReligions>    		
   </Religion.TraitDef_ReligionTrait>
-</Defs>
 ```
 ## Let's start.
  
